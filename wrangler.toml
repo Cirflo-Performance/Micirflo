@@ -1,0 +1,9 @@
+name = "micirflo"
+compatibility_date = "2026-08-20"
+pages_build_output_dir = "public"
+
+# Cuando conectemos D1, descomentar y completar el database_id:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "micirflo"
+# database_id = "PEGAR_ID_DE_D1"
